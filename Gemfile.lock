@@ -140,7 +140,7 @@ GEM
     json-schema (6.2.1)
       addressable (~> 2.8)
       bigdecimal (>= 3.1, < 5)
-    jwt (3.3.0)
+    jwt (3.3.2)
       base64
     language_server-protocol (3.17.0.6)
     launchy (3.1.1)
@@ -422,7 +422,7 @@ DEPENDENCIES
   factory_bot_rails
   faker
   image_processing (~> 2.0)
-  jwt (~> 3.2)
+  jwt (~> 3.3)
   letter_opener_web
   lograge
   newrelic_rpm
